@@ -22,7 +22,7 @@
     "masterRooms": [
       {
         "slug": "deluxe",
-        "image": "/images/DSC_0271.JPG",
+        "image": "/images/DSC_0264.JPG",
         "tag": "Twin Room",
         "title": "Twin Bedroom",
         "description": "Comfortable room with two single beds,Wi-Fi,private bath,and LED TV.",
@@ -40,7 +40,7 @@
             "label": "Bed"
           }
         ],
-        "price": "Rs 4500 / night",
+        "price": "Rs 10,000 / night",
         "availability": "Available",
         "roomNumber": "101"
       },
@@ -64,13 +64,13 @@
             "label": "Bed"
           }
         ],
-        "price": "Rs 6,000 / night",
+        "price": "Rs 8,000 / night",
         "availability": "Booked",
         "roomNumber": "102"
       },
       {
         "slug": "standard",
-        "image": "/images/DSC_0267.JPG",
+        "image": "/images/IMG_3471.JPG",
         "tag": "Deluxe",
         "title": "Double Deluxe Room",
         "description": "Elegant room with luxury bed, modern interior and peaceful stay.",
@@ -88,7 +88,7 @@
             "label": "Bed"
           }
         ],
-        "price": "Rs 8,000 / night",
+        "price": "Rs 6,000 / night",
         "availability": "Booked",
         "roomNumber": "103"
       }
@@ -97,7 +97,7 @@
     "availableRooms": [
       {
         "slug": "deluxe",
-        "image": "/images/IMG_3471.JPG",
+        "image": "/images/DSC_0264.JPG",
         "tag": "Deluxe",
         "title": "Deluxe Room",
         "description": "Spacious deluxe room with modern interior and luxury feel.",
@@ -107,7 +107,7 @@
           "fa-solid fa-car",
           "fa-solid fa-bell-concierge"
         ],
-        "price": "Rs 7,000 / night",
+        "price": "Rs 10,000 / night",
         "availability": "Available",
         "roomNumber": "101"
       },
@@ -123,13 +123,13 @@
           "fa-solid fa-bed",
           "fa-solid fa-bath"
         ],
-        "price": "Rs 9,000 / night",
+        "price": "Rs 8,000 / night",
         "availability": "Booked",
         "roomNumber": "102"
       },
       {
         "slug": "standard",
-        "image": "/images/DSC_0264.JPG",
+        "image": "/images/IMG_3471.JPG",
         "tag": "Standard",
         "title": "Standard Room",
         "description": "Affordable and comfortable stay for short visits.",
@@ -139,7 +139,7 @@
           "fa-solid fa-bed",
           "fa-solid fa-bell-concierge"
         ],
-        "price": "Rs 4,500 / night",
+        "price": "Rs 6,000 / night",
         "availability": "Booked",
         "roomNumber": "103"
       }
@@ -251,9 +251,9 @@
     "deluxe": {
       "name": "Double Deluxe Room",
       "heroSubtitle": "Perfect for families with multiple beds and full comfort.",
-      "price": "Rs 8,000 / night",
+      "price": "Rs 10,000 / night",
       "images": [
-        "https://kinsley.bslthemes.com/city/wp-content/uploads/sites/6/2021/12/rom-pic-5-1536x1024.jpg"
+        "/images/DSC_0264.JPG"
       ],
       "desc": "Elegant room with luxury bed, modern interior and peaceful stay.",
       "icons": [
@@ -305,7 +305,7 @@
     "family": {
       "name": "Family Room",
       "heroSubtitle": "Perfect for families with multiple beds and full comfort.",
-      "price": "Rs 9,000 / night",
+      "price": "Rs 8,000 / night",
       "images": [
         "https://kinsley.bslthemes.com/city/wp-content/uploads/sites/6/2021/12/rom-pic-3-1536x1019.jpg"
       ],
@@ -359,9 +359,9 @@
     "standard": {
       "name": "Standard Room",
       "heroSubtitle": "Perfect for families with multiple beds and full comfort.",
-      "price": "Rs 4,500 / night",
+      "price": "Rs 6,000 / night",
       "images": [
-        "https://kinsley.bslthemes.com/city/wp-content/uploads/sites/6/2021/12/rom-pic-3-1536x1019.jpg"
+        "/images/IMG_3471.JPG"
       ],
       "desc": "Affordable and comfortable stay for short visits.",
       "icons": [
