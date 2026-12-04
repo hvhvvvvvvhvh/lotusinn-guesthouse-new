@@ -1,6 +1,1 @@
 .publicSite{background:#f8f7f2;color:#173e32;font-size:16px;line-height:1.75}
-.publicSite .headerFrame{overflow:visible;background:#f8f7f2}
-.publicSite :global(header.header .menu a){font-size:15px}
-.publicSite :global(header.header .menu){gap:21px}
-.publicSite :global(header.header .menu a.btn){font-size:15px}
-@media(max-width:1000px){.publicSite :global(header.header .menu a){font-size:16px}}

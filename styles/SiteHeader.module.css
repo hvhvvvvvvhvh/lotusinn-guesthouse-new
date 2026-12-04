@@ -1,0 +1,11 @@
+/* The header and its open menu stay in document flow and reserve their own space. */
+.header{position:relative;width:100%;height:auto;background:#f8f7f2;color:#173e32;isolation:isolate;z-index:10}
+.bar{box-sizing:border-box;width:100%;max-width:1360px;margin:0 auto;min-height:96px;padding:20px 40px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:24px}
+.logo{display:block;justify-self:start;flex-shrink:0;line-height:0}.logo img{display:block;width:162px;max-width:100%;height:auto;max-height:64px;object-fit:contain;filter:none}
+.menu{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:10px 22px;min-width:0;position:static;width:auto;height:auto;margin:0;padding:0}
+.menu a{display:inline-flex;align-items:center;justify-content:center;gap:15px;padding:10px 0;min-height:44px;color:#2d4535;font:500 15px/1.6 Poppins,Arial,sans-serif;text-decoration:none;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}
+.menu a:hover,.menu a[aria-current=page]{color:#526e3c;text-decoration:underline;text-underline-offset:6px}.menu a.book{background:#234b38;color:#fff;border:1px solid #234b38;border-radius:7px;padding:12px 22px;text-decoration:none}.menu a.book:hover{background:#163c2c}
+.toggle{display:none;box-sizing:border-box;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;padding:0;border:1px solid #b9c8af;border-radius:50%;background:transparent;color:#234b38;cursor:pointer;font:400 27px/1 Arial,sans-serif;box-shadow:none}
+.header :is(a,button):focus-visible{outline:3px solid #a57b31;outline-offset:4px}
+@media(max-width:1100px){.bar{min-height:82px;padding:18px 28px;grid-template-columns:minmax(0,1fr) 44px;gap:0 20px}.toggle{display:flex;justify-self:end}.menu{display:none;grid-column:1/-1;margin-top:18px;padding:14px;background:#fdfdf8;border:1px solid #d9dece;border-radius:12px;gap:0;align-items:stretch;justify-content:flex-start;flex-direction:column}.menu.open{display:flex}.menu a{justify-content:flex-start;width:100%;padding:13px 14px;font-size:16px;border-radius:5px}.menu a.book{justify-content:center;margin-top:10px;padding:14px 18px}.logo img{max-height:52px}}
+@media(max-width:760px){.bar{min-height:78px;padding:16px 22px}.logo img{width:145px;max-height:46px}.menu{margin-top:16px;padding:12px}}
